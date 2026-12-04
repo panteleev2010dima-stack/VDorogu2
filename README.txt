@@ -1,8 +1,25 @@
-КАК СОБРАТЬ APK
-1. Установите Android Studio (бесплатно): developer.android.com/studio
-2. File > Open > выберите эту папку. Дождитесь Gradle Sync (нужен интернет).
-3. Меню Build > Build Bundle(s) / APK(s) > Build APK(s).
-   Готовый файл: app/build/outputs/apk/debug/app-debug.apk
-4. Для Google Play: Build > Generate Signed Bundle / APK.
+# 🚂 Приложение «В дорогу»
 
-Приложение лежит в app/src/main/assets/index.html — его можно править.
+«В дорогу» — это цифровой помощник для пассажиров РЖД. Приложение решает проблему досуга на вокзалах: оно подсказывает, где поесть, что посмотреть и как провести время, пока ждешь поезд.
+
+Автор проекта: Дмитрий, студент РГУПС (Ростовский государственный университет путей сообщения).
+
+## 🌟 Главные фишки
+*   Авторизация без пароля: Вход в приложение за 2 секунды через Telegram-бота.
+*   Кроссплатформенность: Работает на Android (APK) и iOS (PWA).
+*   Современный стек: Cloudflare Workers (сервер), KV (база данных), Kotlin/Java (Android), HTML/JS (Web).
+
+## 📥 Как скачать и установить?
+*   Для Android: Перейдите в раздел [Releases](ссылка_на_твои_релизы) и скачайте файл .apk.
+*   Для iPhone (iOS): Откройте [PWA-версию](https://vdorogu.panteleev2010dima.workers.dev) в Safari, нажмите «Поделиться» -> «На экран "Домой"».
+*   Telegram-бот: [@vdorogu_planner_bot](https://t.me/vdorogu_planner_bot)
+
+## 🛠 Как собрать проект (для разработчиков)
+1. Установите Android Studio.
+2. Откройте папку проекта.
+3. Дождитесь Gradle Sync.
+4. Меню Build -> Build Bundle(s) / APK(s) -> Build APK(s).
+5. Готовый файл: app/build/outputs/apk/debug/app-debug.apk.
+
+## 📱 Медиа и сообщество
+*   TikTok (дневник разработки): [@vdorogu4](https://www.tiktok.com/@vdorogu4)
